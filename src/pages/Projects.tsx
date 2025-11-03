@@ -15,7 +15,7 @@ const Projects: React.FC = () => {
     {
       name: "E-Commerce App",
       description:
-        "A full-featured e-commerce mobile app built with React Native and Node.js backend. Supports product listing, cart, authentication, and order management.",
+        "A full-featured e-commerce mobile application built with React Native, featuring multi-language support (English & Nepali), theme customization, Firebase authentication, and state management with Redux Toolkit.",
       status: "Completed",
       category: "Mobile App",
       githubUrl: "https://github.com/Grishj/E-commerce",
