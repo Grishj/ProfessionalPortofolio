@@ -87,23 +87,29 @@ const Resume: React.FC = () => {
                   and secure payments.
                 </li>
                 <li>
-                  <span className="font-medium">BookWorms </span> – Book
-                  Recommendation App, Share recommendations with friends
+                  <span className="font-medium">BookWorms</span> – Book
+                  Recommendation App, share recommendations with friends.
                 </li>
                 <li>
                   <span className="font-medium">Expense Tracker</span> – A
                   personal finance app for managing and visualizing daily
                   expenses offline.
                 </li>
-                <li>
-                  <span className="font-medium">DevTinder</span> – A networking
-                  app for developers with real-time chat and project matching
-                  features.
-                </li>
+
                 <li>
                   <span className="font-medium">PillReminder</span> – A
                   healthcare app to manage medicine schedules with notifications
                   and tracking.
+                </li>
+                <li>
+                  <span className="font-medium">Chat Room App</span> – A
+                  real-time chat application built using WebSockets in React
+                  Native for instant messaging.
+                </li>
+                <li>
+                  <span className="font-medium">E-Commerce App</span> – A modern
+                  shopping app built with React Native, product browsing, and
+                  order management.
                 </li>
               </ul>
             </div>

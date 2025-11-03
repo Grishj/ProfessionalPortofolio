@@ -4,13 +4,31 @@ import { Github, ExternalLink } from "lucide-react";
 const Projects: React.FC = () => {
   const projects = [
     {
+      name: "Chat App",
+      description:
+        "A real-time chat application built using React Native for frontend and Node.js with WebSocket for backend, enabling live messaging between users.",
+      status: "Completed",
+      category: "Mobile App",
+      githubUrl: "https://github.com/Grishj/ChatRoom",
+      demoUrl: null,
+    },
+    {
+      name: "E-Commerce App",
+      description:
+        "A full-featured e-commerce mobile app built with React Native and Node.js backend. Supports product listing, cart, authentication, and order management.",
+      status: "Completed",
+      category: "Mobile App",
+      githubUrl: "https://github.com/Grishj/E-commerce",
+      demoUrl: null,
+    },
+    {
       name: "BookWorms Mobile App",
       description:
         "A feature-rich mobile application built with React Native and Expo that helps users discover and recommend books. Features personalized recommendations, user reviews, favorites, and cloud-based image storage with Cloudinary. Backend powered by Node.js, Express, and MongoDB.",
       status: "Completed",
       category: "Mobile App",
-      githubUrl: "https://github.com/Grishj/bookhub", // Your actual GitHub URL
-      demoUrl: null, // Add demo URL if available
+      githubUrl: "https://github.com/Grishj/bookhub",
+      demoUrl: null,
     },
     {
       name: "Medicine Reminder App",
@@ -18,8 +36,8 @@ const Projects: React.FC = () => {
         "A feature-rich mobile application built with React Native that helps users manage their daily medication schedule with reminders, notifications, dosage tracking, and history logs. Backend powered by Node.js and PostgreSQL.",
       status: "Ongoing",
       category: "Mobile App",
-      githubUrl: "https://github.com/Grishj/MedicineReminderApp", // Replace with actual GitHub URL
-      demoUrl: null, // Add demo URL if available
+      githubUrl: "https://github.com/Grishj/MedicineReminderApp",
+      demoUrl: null,
     },
     {
       name: "LicenseMaster",
@@ -27,8 +45,8 @@ const Projects: React.FC = () => {
         "Computer Engineering License Preparation app, designed to help students prepare for licensing exams with mock tests and resources.",
       status: "Completed",
       category: "Education App",
-      githubUrl: "https://github.com/Grishj/LicenseMaster", // Replace with actual GitHub URL
-      demoUrl: null, // Add demo URL if available
+      githubUrl: "https://github.com/Grishj/LicenseMaster",
+      demoUrl: null,
     },
     {
       name: "HomeSolution: On Demand Home Service",
@@ -36,8 +54,8 @@ const Projects: React.FC = () => {
         "Completed on-demand home service app that connects users with local service providers, built with React Native and Node.js backend.",
       status: "Completed",
       category: "Mobile App",
-      githubUrl: "https://github.com/Grishj/HomeSolution", // Replace with actual GitHub URL
-      demoUrl: null, // Add demo URL if available
+      githubUrl: "https://github.com/Grishj/HomeSolution",
+      demoUrl: null,
     },
     {
       name: "Expense Tracker",
@@ -45,8 +63,8 @@ const Projects: React.FC = () => {
         "Completed expense tracking app with features like user authentication, expense management, and visualization built in React Native.",
       status: "Completed",
       category: "Mobile App",
-      githubUrl: "https://github.com/Grishj/Expense_Tracker", // Replace with actual GitHub URL
-      demoUrl: null, // Add demo URL if available
+      githubUrl: "https://github.com/Grishj/Expense_Tracker",
+      demoUrl: null,
     },
   ];
 

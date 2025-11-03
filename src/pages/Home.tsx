@@ -26,11 +26,9 @@ const Home: React.FC = () => {
                   <p className="text-gray-700 leading-relaxed mb-4">
                     I'm <strong>Grish Joshi</strong>, a passionate React Native
                     developer specializing in cross-platform mobile
-                    applications. I create seamless iOS and Android experiences
-                    using <strong>React Native</strong>, <strong>Expo</strong>,
-                    and <strong>TypeScript</strong>, with backend solutions
-                    powered by <strong>Node.js</strong> and{" "}
-                    <strong>PostgreSQL</strong>.
+                    applications., <strong>Expo</strong>, and{" "}
+                    <strong>TypeScript</strong>, with backend solutions powered
+                    by <strong>Node.js</strong> and <strong>PostgreSQL</strong>.
                   </p>
                 </section>
 
@@ -44,9 +42,9 @@ const Home: React.FC = () => {
                     from UI/UX design with <strong>React Navigation</strong> and{" "}
                     <strong>Styled Components</strong> to state management with{" "}
                     <strong>Redux Toolkit</strong> and{" "}
-                    <strong>Context API</strong>. I'm proficient in native
+                    {/* <strong>Context API</strong>. I'm proficient in native
                     module integration, push notifications, offline storage, and
-                    app store deployment for both platforms.
+                    app store deployment for both platforms. */}
                   </p>
                 </section>
 
@@ -58,9 +56,9 @@ const Home: React.FC = () => {
                   <p className="text-gray-700 leading-relaxed mb-4">
                     I believe in building production-ready mobile apps that
                     users love. My portfolio includes quiz platforms, expense
-                    tracking apps, service booking systems, and e-commerce
-                    solutions - all optimized for performance and user
-                    engagement.
+                    tracking apps, service booking systems,ChatRoom and
+                    e-commerce solutions - all optimized for performance and
+                    user engagement.
                   </p>
                 </section>
 

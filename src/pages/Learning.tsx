@@ -73,7 +73,7 @@ const Learning: React.FC = () => {
         {
           name: "Mobile Backend Integration",
           details:
-            "REST APIs, GraphQL, async storage, offline data synchronization, and real-time updates in React Native apps.",
+            "REST APIs, async storage, offline data synchronization, and real-time updates in React Native apps.",
         },
       ],
     },
