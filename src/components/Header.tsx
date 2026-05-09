@@ -35,11 +35,10 @@ const Header: React.FC = () => {
                 <Link
                   key={item.path}
                   to={item.path}
-                  className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-orange-50 ${
-                    isActive
+                  className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-orange-50 ${isActive
                       ? "bg-orange-600 text-white shadow-sm"
                       : "text-gray-700 hover:text-orange-600"
-                  }`}
+                    }`}
                 >
                   {item.label}
                 </Link>

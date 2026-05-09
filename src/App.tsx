@@ -22,7 +22,7 @@ function App() {
             <Route path="/teaching" element={<Teaching />} />
             <Route path="/learning" element={<Learning />} />
             <Route path="/research" element={<Research />} />
-            <Route path="/Projects" element={<Projects />} />
+            <Route path="/projects" element={<Projects />} />
             <Route path="/dissemination" element={<Dissemination />} />
           </Routes>
         </main>

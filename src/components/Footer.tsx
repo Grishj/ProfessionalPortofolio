@@ -4,8 +4,8 @@ import { Github, Linkedin, X } from "lucide-react";
 const Footer: React.FC = () => {
   const socialLinks = [
     { icon: Github, label: "GitHub", href: "https://github.com/Grishj/" },
-    { icon: Linkedin, label: "LinkedIn", href: "#" },
-    { icon: X, label: "X", href: "#" }, // { icon: Globe, label: 'Google Scholar', href: '#' },
+    { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/grish-joshi-6877b4278/" },
+    // { icon: Globe, label: 'Google Scholar', href: '#' },
     // { icon: BookOpen, label: 'ORCID', href: '#' },
     // { icon: Globe, label: 'Web of Science', href: '#' },
     //{ icon: Users, label: 'Scopus', href: '#' },
