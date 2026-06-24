@@ -1,0 +1,424 @@
+{
+  "personal": {
+    "name": "Er.Grish Joshi",
+    "title": "Computer Engineer",
+    "subtitle": "Mobile App Developer(React-Native)",
+    "email": "joshigrish058@gmail.com",
+    "phone": "+977-9765645686",
+    "address": "Koteshwor, Kathmandu",
+    "portfolioUrl": "https://grishjoshi.com.np/",
+    "portfolioLabel": "grishjoshi",
+    "role": "React Native Developer/ Ai Enthusiast mainly agent based system and machine learning",
+    "roleSubtext": "Freelance / Remote / Kathmandu, Nepal",
+    "location": "Kathmandu, Nepal",
+    "availability": "Available for freelance projects"
+  },
+
+  "navigation": [
+    { "path": "/", "label": "Home", "active": true },
+    { "path": "/resume", "label": "Resume", "active": true },
+    { "path": "/cv-generator", "label": "CV Generator", "active": true },
+    { "path": "/teaching", "label": "Teaching", "active": false },
+    { "path": "/learning", "label": "Learning", "active": true },
+    { "path": "/research", "label": "Research", "active": false },
+    { "path": "/Projects", "label": "Projects", "active": true },
+    { "path": "/dissemination", "label": "Dissemination", "active": false }
+  ],
+
+  "about": {
+    "intro": "I'm <strong>{name}</strong>, a passionate React Native developer specializing in cross-platform mobile applications., <strong>Expo</strong>, and <strong>TypeScript</strong>, with backend solutions powered by <strong>Node.js</strong> and <strong>PostgreSQL</strong>.",
+    "technicalExpertise": "My expertise spans the entire mobile development lifecycle - from UI/UX design with <strong>React Navigation</strong> and <strong>Styled Components</strong> to state management with <strong>Redux Toolkit</strong> and ",
+    "philosophy": "I believe in building production-ready mobile apps that users love. My portfolio includes quiz platforms, expense tracking apps, service booking systems,ChatRoom and e-commerce solutions - all optimized for performance and user engagement.",
+    "continuousLearning": "Currently expanding my skillset in <strong>Python</strong> for backend integrations.",
+    "callToAction": "I'm passionate about creating mobile experiences that make a difference and am always excited to collaborate on innovative mobile projects. Let's build something amazing together!"
+  },
+
+  "resume": {
+    "downloadFileName": "grishjoshicv.pdf",
+    "skills": [
+      "JavaScript (Intermediate)",
+      "SQL (Intermediate)",
+      "Python (Intermediate)",
+      "Docker (Basic)",
+      "Linux (Basic)",
+      "React Native, Node.js",
+      "Git, CI/CD"
+    ],
+    "projects": [
+      {
+        "name": "On-Demand Home Service Mobile App",
+        "description": "A full-stack booking app with real-time location tracking and secure payments."
+      },
+      {
+        "name": "BookWorms",
+        "description": "Book Recommendation App, share recommendations with friends."
+      },
+      {
+        "name": "Expense Tracker",
+        "description": "A personal finance app for managing and visualizing daily expenses offline."
+      },
+      {
+        "name": "PillReminder",
+        "description": "A healthcare app to manage medicine schedules with notifications and tracking."
+      },
+      {
+        "name": "Chat Room App",
+        "description": "A real-time chat application built using WebSockets in React Native for instant messaging."
+      },
+      {
+        "name": "E-Commerce App",
+        "description": "A modern shopping app built with React Native, product browsing, and order management."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's in Computer Engineering",
+        "institution": "Paschimanchal College",
+        "details": null
+      },
+      {
+        "degree": "+2 Science",
+        "institution": "Little Buddha, Mahendranagar",
+        "details": "President, Adarsh IT Club"
+      },
+      {
+        "degree": "SEE",
+        "institution": "Adarsh Vidhya Niketan, Mahendranagar",
+        "details": null
+      }
+    ]
+  },
+
+  "projects": [
+    {
+      "name": "Chat App",
+      "description": "A real-time chat application built using React Native for frontend and Node.js with WebSocket for backend, enabling live messaging between users.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/ChatRoom",
+      "demoUrl": null
+    },
+    {
+      "name": "E-Commerce App",
+      "description": "A full-featured e-commerce mobile application built with React Native, featuring multi-language support (English & Nepali), theme customization, Firebase authentication, and state management with Redux Toolkit.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/E-commerce",
+      "demoUrl": null
+    },
+    {
+      "name": "BookWorms Mobile App",
+      "description": "A feature-rich mobile application built with React Native and Expo that helps users discover and recommend books. Features personalized recommendations, user reviews, favorites, and cloud-based image storage with Cloudinary. Backend powered by Node.js, Express, and MongoDB.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/bookhub",
+      "demoUrl": null
+    },
+    {
+      "name": "Medicine Reminder App",
+      "description": "A feature-rich mobile application built with React Native that helps users manage their daily medication schedule with reminders, notifications, dosage tracking, and history logs. Backend powered by Node.js and PostgreSQL.",
+      "status": "Ongoing",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/MedicineReminderApp",
+      "demoUrl": null
+    },
+    {
+      "name": "LicenseMaster",
+      "description": "Computer Engineering License Preparation app, designed to help students prepare for licensing exams with mock tests and resources.",
+      "status": "Completed",
+      "category": "Education App",
+      "githubUrl": "https://github.com/Grishj/LicenseMaster",
+      "demoUrl": null
+    },
+    {
+      "name": "HomeSolution: On Demand Home Service",
+      "description": "Completed on-demand home service app that connects users with local service providers, built with React Native and Node.js backend.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/HomeSolution",
+      "demoUrl": null
+    },
+    {
+      "name": "Expense Tracker",
+      "description": "Completed expense tracking app with features like user authentication, expense management, and visualization built in React Native.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "githubUrl": "https://github.com/Grishj/Expense_Tracker",
+      "demoUrl": null
+    }
+  ],
+
+  "learning": {
+    "title": "My Learning Journey",
+    "subtitle": "React Native & Mobile Development Mastery",
+    "courseData": [
+      {
+        "year": "2025",
+        "courses": [
+          {
+            "name": "Zustand State Management",
+            "details": "Lightweight state management for React Native apps, learning global state patterns, async actions, and store persistence."
+          },
+          {
+            "name": "Redux Toolkit (RTK) with React Native",
+            "details": "Modern Redux patterns using RTK Query for API management, slices, and efficient state updates in mobile applications."
+          },
+          {
+            "name": "Basic TypeScript with React Native",
+            "details": "Type-safe React Native development covering basic TypeScript concepts, interfaces, and component typing for better code quality."
+          },
+          {
+            "name": "NativeWind Styling",
+            "details": "Tailwind CSS for React Native using NativeWind, creating responsive mobile designs with utility-first CSS approach."
+          },
+          {
+            "name": "Docker for Mobile Development",
+            "details": "Containerizing React Native development environment, backend APIs, and database setup for consistent cross-platform development."
+          },
+          {
+            "name": "Native Module Development (iOS & Android)",
+            "details": "Building custom native modules using Swift/Objective-C for iOS and Java/Kotlin for Android to extend React Native capabilities."
+          },
+          {
+            "name": "React Native Performance Optimization",
+            "details": "Memory management, lazy loading, image optimization, bundle splitting, and Flipper debugging for production-ready apps."
+          },
+          {
+            "name": "React Native Testing & CI/CD",
+            "details": "Unit testing with Jest, E2E testing with Detox, automated testing pipelines, and app distribution via Fastlane."
+          }
+        ]
+      },
+      {
+        "year": "2024",
+        "courses": [
+          {
+            "name": "React Native Fundamentals with Expo",
+            "details": "Complete React Native development using Expo CLI, EAS Build, navigation, and third-party library integration."
+          },
+          {
+            "name": "Mobile UI/UX Design Implementation",
+            "details": "Implementing modern mobile designs with React Native Elements, NativeBase, and custom animations using Reanimated."
+          },
+          {
+            "name": "Firebase Integration for Mobile Apps",
+            "details": "Authentication, real-time database, cloud storage, push notifications, and analytics integration in React Native."
+          },
+          {
+            "name": "React Native Navigation & Routing",
+            "details": "Mastering React Navigation v6, stack, tab, drawer navigations, deep linking, and navigation state management."
+          },
+          {
+            "name": "Mobile Backend Integration",
+            "details": "REST APIs, async storage, offline data synchronization, and real-time updates in React Native apps."
+          }
+        ]
+      }
+    ],
+    "focusAreas": [
+      "Zustand advanced patterns and middleware",
+      "Redux Toolkit Query optimization",
+      "NativeWind responsive design patterns",
+      "Docker containerization for mobile backends",
+      "TypeScript integration best practices"
+    ],
+    "upcomingGoals": [
+      "React Native for Web development",
+      "Advanced GraphQL and mobile caching",
+      "Mobile DevOps and automated deployment",
+      "Kubernetes for mobile backend scaling",
+      "Advanced TypeScript patterns"
+    ],
+    "philosophy": "As a React Native developer, I believe in building real mobile applications while learning. My approach combines hands-on project development with deep understanding of mobile-specific concepts like platform differences, performance optimization, and user experience design. Each learning milestone involves creating production-ready mobile apps that solve real problems, from simple utilities to complex cross-platform solutions with native integrations."
+  },
+
+  "teaching": {
+    "title": "Courses I've Taught",
+    "subtitle": "Personal & Project-Based Teaching Programs",
+    "courseData": [
+      {
+        "year": "2024",
+        "courses": [
+          {
+            "name": "Automation Testing with Java & Selenium",
+            "details": "Advanced hands-on course for aspiring QA Engineers focusing on real-world automation frameworks."
+          },
+          {
+            "name": "React Native App Development",
+            "details": "Full-stack mobile development covering Expo, navigation, state management, and backend integration."
+          },
+          {
+            "name": "Node.js & PostgreSQL Backend",
+            "details": "API development using Express.js and PostgreSQL with ORM (Prisma) and authentication."
+          },
+          {
+            "name": "Data Structures & Algorithms with Python",
+            "details": "Focused on algorithmic thinking and solving coding challenges from beginner to intermediate."
+          },
+          {
+            "name": "Git & CI/CD Essentials",
+            "details": "Practical Git, GitHub, and GitHub Actions usage for automation and team workflows."
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "courses": [
+          {
+            "name": "Intro to Full Stack Mobile Apps",
+            "details": "React Native with Expo and Firebase for complete mobile app development cycle."
+          },
+          {
+            "name": "Beginner Python Programming",
+            "details": "Hands-on beginner Python with focus on syntax, problem solving, and small apps."
+          }
+        ]
+      }
+    ],
+    "philosophy": "I believe in learning by doing. My teaching style blends theory with practical implementation, using real-world projects and challenges. I guide learners to build full-stack apps, automate tests, and solve algorithmic problems while mastering tools like Git, Selenium, and CI/CD workflows. Each course is crafted to spark curiosity and build confidence through hands-on experience."
+  },
+
+  "research": {
+    "interests": [
+      {
+        "title": "Software Testing",
+        "description": "Advanced testing methodologies, test automation frameworks, and quality assurance practices."
+      },
+      {
+        "title": "Web Automation",
+        "description": "Browser automation, cross-platform testing, and modern web testing tools."
+      },
+      {
+        "title": "Software Engineering",
+        "description": "Development methodologies, software architecture, and engineering best practices."
+      },
+      {
+        "title": "Open Source",
+        "description": "Community-driven development, tool creation, and collaborative software projects."
+      }
+    ],
+    "publications": [
+      {
+        "title": "\"Advanced Test Automation Strategies for Modern Web Applications\"",
+        "journal": "Journal of Software Engineering, 2024",
+        "description": "Comprehensive analysis of current web testing methodologies and their effectiveness."
+      },
+      {
+        "title": "\"Selenium Manager: Simplifying WebDriver Management\"",
+        "journal": "IEEE Software, 2023",
+        "description": "Technical paper introducing Selenium Manager and its impact on test automation."
+      },
+      {
+        "title": "\"Cross-Platform Mobile Testing with Automated Tools\"",
+        "journal": "ACM Computing Surveys, 2023",
+        "description": "Survey of mobile testing approaches and automated testing solutions."
+      }
+    ],
+    "metrics": [
+      { "value": "55+", "label": "Published Papers" },
+      { "value": "1,200+", "label": "Citations" },
+      { "value": "25+", "label": "Conference Presentations" },
+      { "value": "15+", "label": "Open Source Projects" }
+    ],
+    "collaborations": [
+      {
+        "title": "Selenium Project",
+        "subtitle": "Tech Lead & Core Contributor"
+      },
+      {
+        "title": "International Conferences",
+        "subtitle": "Program Committee Member"
+      },
+      {
+        "title": "Academic Partnerships",
+        "subtitle": "Research Collaborations"
+      },
+      { "title": "Industry Partners", "subtitle": "Technology Transfer" }
+    ]
+  },
+
+  "dissemination": {
+    "intro": "I actively share knowledge through international conferences, workshops, online courses, and technical publications. My goal is to make test automation and software engineering practices accessible to developers worldwide.",
+    "stats": [
+      { "value": "50+", "label": "Conference Talks" },
+      { "value": "25+", "label": "Countries Visited" },
+      { "value": "100k+", "label": "People Reached" },
+      { "value": "15+", "label": "Online Courses" }
+    ],
+    "conferences": [
+      {
+        "title": "SeleniumConf 2024",
+        "type": "Keynote",
+        "location": "Chicago, USA",
+        "date": "October 2024",
+        "topic": "The Future of Web Test Automation",
+        "audience": "500+ attendees"
+      },
+      {
+        "title": "TestCon Europe 2024",
+        "type": "Workshop",
+        "location": "Vilnius, Lithuania",
+        "date": "September 2024",
+        "topic": "Advanced Selenium WebDriver Techniques",
+        "audience": "150+ participants"
+      },
+      {
+        "title": "QA World Conference",
+        "type": "Technical Talk",
+        "location": "Virtual",
+        "date": "June 2024",
+        "topic": "Building Resilient Test Automation Frameworks",
+        "audience": "1000+ viewers"
+      },
+      {
+        "title": "European Testing Conference",
+        "type": "Panel Discussion",
+        "location": "Valencia, Spain",
+        "date": "April 2024",
+        "topic": "Open Source Testing Tools: Past, Present & Future",
+        "audience": "300+ attendees"
+      }
+    ],
+    "mediaFeatures": [
+      {
+        "title": "Test Automation University",
+        "type": "Course Instructor",
+        "description": "Created comprehensive courses on Selenium WebDriver and test automation best practices.",
+        "reach": "50k+ students"
+      },
+      {
+        "title": "Testing Podcast Network",
+        "type": "Guest Speaker",
+        "description": "Regular appearances discussing latest trends in test automation and open source development.",
+        "reach": "25k+ downloads per episode"
+      },
+      {
+        "title": "Developer Blog Series",
+        "type": "Technical Writer",
+        "description": "Weekly articles on software testing, automation frameworks, and development practices.",
+        "reach": "100k+ monthly readers"
+      }
+    ],
+    "speakingCTA": {
+      "title": "Speaking Opportunities",
+      "text": "I'm available for conference keynotes, technical workshops, and educational seminars. Topics include test automation, software engineering, and open source development.",
+      "email": "boni.garcia@uc3m.es"
+    }
+  },
+
+  "footer": {
+    "copyright": "Copyright © {year} {name}. All Rights Reserved.",
+    "socialLinks": [
+      {
+        "icon": "Github",
+        "label": "GitHub",
+        "href": "https://github.com/Grishj/"
+      },
+      {
+        "icon": "Linkedin",
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/grish-joshi-6877b4278/"
+      }
+    ]
+  }
+}
