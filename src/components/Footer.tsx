@@ -1,41 +1,40 @@
 import React from "react";
-import { Github, Linkedin, X } from "lucide-react";
+import * as Icons from "lucide-react";
+import siteData from "../data/siteData.json";
 
 const Footer: React.FC = () => {
-  const socialLinks = [
-    { icon: Github, label: "GitHub", href: "https://github.com/Grishj/" },
-    { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/grish-joshi-6877b4278/" },
-    // { icon: Globe, label: 'Google Scholar', href: '#' },
-    // { icon: BookOpen, label: 'ORCID', href: '#' },
-    // { icon: Globe, label: 'Web of Science', href: '#' },
-    //{ icon: Users, label: 'Scopus', href: '#' },
-    // { icon: Zap, label: 'ResearchGate', href: '#' },
-    // { icon: Users, label: 'StackOverflow', href: '#' },
-    // { icon: Share2, label: 'SlideShare', href: '#' },
-  ];
+  const { personal, footer } = siteData;
+
+  const currentYear = new Date().getFullYear().toString();
+  const copyrightText = footer.copyright
+    .replace("{year}", currentYear)
+    .replace("{name}", personal.name);
 
   return (
     <footer className="bg-gray-800 text-white py-8">
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-6">
           <p className="text-sm text-gray-400">
-            Copyright © 2025 Grish Joshi. All Rights Reserved.
+            {copyrightText}
           </p>
         </div>
 
         <div className="flex justify-center space-x-6 flex-wrap">
-          {socialLinks.map((link, index) => (
-            <a
-              key={index}
-              href={link.href}
-              className="flex items-center space-x-2 text-orange-400 hover:text-orange-300 transition-colors duration-200"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <link.icon size={16} />
-              <span className="text-sm hidden sm:inline">{link.label}</span>
-            </a>
-          ))}
+          {footer.socialLinks.map((link, index) => {
+            const IconComponent = (Icons as unknown as Record<string, React.ComponentType<{ size?: number }>>)[link.icon] || Icons.HelpCircle;
+            return (
+              <a
+                key={index}
+                href={link.href}
+                className="flex items-center space-x-2 text-orange-400 hover:text-orange-300 transition-colors duration-200"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <IconComponent size={16} />
+                <span className="text-sm hidden sm:inline">{link.label}</span>
+              </a>
+            );
+          })}
         </div>
       </div>
     </footer>
