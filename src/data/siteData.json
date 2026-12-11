@@ -1,17 +1,17 @@
 {
   "personal": {
-    "name": "Er.Grish Joshi",
+    "name": "Grish Joshi",
     "title": "Computer Engineer",
-    "subtitle": "Mobile App Developer (React Native) & AI Enthusiast",
-    "email": "joshigrish058@gmail.com",
+    "subtitle": "Software Engineer & AI Enthusiast",
+    "email": "ergrishjoshi@gmail.com",
     "phone": "+977-9765645686",
-    "address": "Koteshwor, Kathmandu",
+    "address": "Kanchanpur, Nepal",
     "portfolioUrl": "https://grishjoshi.com.np/",
     "portfolioLabel": "grishjoshi.com.np",
-    "role": "React Native Developer / AI Enthusiast — Agent-Based Systems & Machine Learning",
-    "roleSubtext": "Freelance / Remote / Kathmandu, Nepal",
-    "location": "Kathmandu, Nepal",
-    "availability": "Available for freelance projects"
+    "role": "Software Engineer",
+    "roleSubtext": "Mobile Applications, Backend Systems, and AI",
+    "location": "Kanchanpur, Nepal",
+    "availability": "Open to Master's programs and research roles in AI and intelligent systems"
   },
 
   "navigation": [
@@ -25,114 +25,74 @@
   ],
 
   "about": {
-    "intro": "I'm <strong>Grish Joshi</strong>, a Computer Engineering graduate and passionate React Native developer specializing in cross-platform mobile applications using <strong>Expo</strong> and <strong>TypeScript</strong>, with backend solutions powered by <strong>Django</strong>, <strong>Node.js</strong>, and <strong>PostgreSQL</strong>.",
-    "technicalExpertise": "My expertise spans the entire mobile development lifecycle — from UI/UX design with <strong>React Navigation</strong> and <strong>NativeWind</strong> to state management with <strong>Redux Toolkit</strong> and <strong>TanStack Query</strong>, and async task processing with <strong>Redis</strong> and <strong>Celery</strong>.",
-    "philosophy": "I believe in building production-ready mobile apps that users love. My portfolio includes a published sports platform (Khelamm), healthcare apps, expense trackers, real-time chat systems, and e-commerce solutions — all optimized for performance and user engagement.",
-    "continuousLearning": "Currently expanding my skillset in <strong>Machine Learning</strong>, <strong>LLMs</strong>, and <strong>Agentic AI systems</strong>, with a goal of pursuing a Master's degree in Data Science or Artificial Intelligence.",
-    "callToAction": "I'm passionate about creating mobile experiences that make a difference and am always excited to collaborate on innovative projects. Let's build something amazing together!"
+    "intro": "I'm <strong>Grish Joshi</strong>, a Computer Engineering graduate with hands-on experience building web and mobile applications, from the first design sketches through to deployment. I work across <strong>React Native</strong> and <strong>TypeScript</strong> on the frontend and <strong>Node.js</strong>, <strong>Django</strong>, and <strong>PostgreSQL</strong> on the backend.",
+    "technicalExpertise": "I have built scalable backend services, user-facing mobile features, and information retrieval systems, including semantic search and <strong>Retrieval-Augmented Generation (RAG)</strong> pipelines. I have also shipped a production mobile app to the Google Play Store, handling app signing, packaging, and release management.",
+    "philosophy": "I enjoy building software that needs to scale and interfaces people actually want to use. I care about understanding why a design works as well as how to implement it.",
+    "continuousLearning": "I'm currently deepening my knowledge of <strong>machine learning</strong>, <strong>deep learning</strong>, and <strong>large language models</strong>. Recent work includes AskMyDoc, a RAG-based document assistant, and a hybrid search ranking that combines geospatial distance with semantic similarity.",
+    "callToAction": "I'm hoping to pursue a Master of Science in Computer Science to build a stronger theoretical foundation and contribute to research in AI and intelligent systems. If you'd like to discuss my work or opportunities, feel free to <a href=\"mailto:ergrishjoshi@gmail.com\">get in touch</a>."
   },
 
   "resume": {
-    "downloadFileName": "grishjoshicv.pdf",
+    "downloadFileName": "joshi_grish.pdf",
     "experience": [
       {
         "company": "Khelamm Pvt. Ltd.",
         "location": "Pokhara, Nepal",
-        "role": "Software Development Engineer (Contract)",
-        "period": "May 2026 – Present",
-        "description": "Contracted to design and implement software solutions for the Khelamm sports platform, contributing to production-level features and application stability."
+        "role": "Software Engineer",
+        "period": "May 2026 – September 2026",
+        "description": "Built and maintained cross-platform features for a production mobile application using React Native and TypeScript. Managed the Google Play Store production release lifecycle, including app signing, build packaging, store compliance, and deployment."
       },
       {
         "company": "Dome Infosys Pvt. Ltd.",
         "location": "Kathmandu, Nepal",
         "role": "React Native App Developer Intern",
         "period": "September 2025 – March 2026",
-        "description": "Developed cross-platform mobile application features using React Native. Built responsive interfaces, integrated APIs, and improved application performance and responsiveness."
+        "description": "Developed responsive, user-focused mobile features in React Native over a six-month internship. Integrated REST APIs and improved application responsiveness and frontend behavior."
       }
     ],
     "education": [
       {
-        "degree": "Bachelor's in Computer Engineering",
-        "institution": "Paschimanchal College, Pokhara",
-        "grade": "74.14%",
+        "degree": "Bachelor's Degree in Computer Engineering",
+        "institution": "Western Region Campus, Institute of Engineering, Tribhuvan University",
+        "grade": "74.04%",
         "period": "2021 – 2025"
       },
       {
-        "degree": "+2 Science",
-        "institution": "Little Buddha, Mahendranagar",
+        "degree": "Higher Secondary (+2), Science",
+        "institution": "Little Buddha Academy, Mahendranagar",
         "grade": "GPA 3.65",
         "period": "2020",
-        "details": "President, Adarsh IT Club"
+        "details": "Full merit scholarship; ranked first in the entrance examination"
       },
       {
         "degree": "Secondary Education Examination (SEE)",
-        "institution": "Adarsh Vidhya Niketan, Kanchanpur",
+        "institution": "Adarsh Vidhya Niketan, Mahendranagar",
         "grade": "GPA 3.65",
         "period": "2018"
       }
     ],
     "englishProficiency": {
-      "test": "IELTS",
+      "test": "IELTS Academic",
       "overall": "6.5",
       "note": "No band below 6.0"
     },
     "skills": [
-      "JavaScript (Intermediate)",
-      "Python (Intermediate)",
-      "SQL (Intermediate)",
-      "Docker (Basic)",
-      "Linux (Basic)",
-      "React Native, Expo",
-      "Django, Node.js",
-      "Redis, Celery",
-      "PostgreSQL, MongoDB",
-      "Git, GitHub"
+      "Programming: Python, JavaScript, TypeScript, C++, SQL",
+      "AI and Machine Learning: Machine learning, deep learning, LLMs, RAG, PyTorch, TensorFlow",
+      "Mobile and Web: React Native, Expo, React.js, Node.js, Express.js, Django, REST APIs",
+      "Databases: PostgreSQL, MongoDB, Firebase, Prisma ORM, Redis",
+      "Tools and Platforms: Git, GitHub, Docker, Linux"
     ],
     "projects": [
       {
-        "name": "Khelamm",
-        "description": "A sports app published on the Google Play Store where users can discover nearby games, host their own matches, and join games created by others.",
-        "stack": "React Native, Expo, Django, PostgreSQL, Redis, Celery"
-      },
-      {
-        "name": "DocsMate",
-        "description": "A two-sided document facilitation marketplace connecting Nepali university students with verified document runners (DartaSathis), featuring escrow payments and a 13-state request lifecycle.",
-        "stack": "React Native, Expo, Django, PostgreSQL, Redis, Celery, Khalti/eSewa"
-      },
-      {
-        "name": "PillReminder",
-        "description": "A healthcare app to manage medicine schedules with notifications, dosage tracking, and history logs.",
-        "stack": "React Native, Node.js, PostgreSQL, Prisma"
-      },
-      {
-        "name": "HomeSolution",
-        "description": "An on-demand home service booking app connecting users with local service providers.",
+        "name": "HomeSolution: On-Demand Home Service Platform",
+        "description": "A full-stack web and mobile platform connecting users with electricians, plumbers, and caretakers. Designed and built the web frontend, mobile frontend, and backend, with a hybrid search ranking that combines geospatial distance with semantic relevance.",
         "stack": "React Native, Node.js, Geolocation API"
       },
       {
-        "name": "Expense Tracker",
-        "description": "A personal finance app for managing and visualizing daily expenses offline.",
-        "stack": "React Native, Local Storage, Data Visualization"
-      },
-      {
-        "name": "Chat Room App",
-        "description": "A real-time chat application built using WebSockets in React Native for instant messaging.",
-        "stack": "React Native, Node.js, WebSocket"
-      },
-      {
-        "name": "E-Commerce App",
-        "description": "A modern shopping app with Firebase authentication, product browsing, cart, and order management.",
-        "stack": "React Native, Firebase"
-      },
-      {
-        "name": "BookWorms",
-        "description": "A book discovery and recommendation app with personalized recommendations, user reviews, and Cloudinary image storage.",
-        "stack": "React Native, Expo, Node.js, MongoDB, Cloudinary"
-      },
-      {
-        "name": "LicenseMaster",
-        "description": "A Computer Engineering license exam preparation app with mock tests and study resources.",
-        "stack": "React Native"
+        "name": "AskMyDoc: Intelligent Document Assistant",
+        "description": "A Retrieval-Augmented Generation (RAG) application that lets users upload documents, retrieve relevant information, and generate context-aware responses using large language models.",
+        "stack": "Python, LangChain, LLMs, Vector Database"
       }
     ]
   },
@@ -157,6 +117,24 @@
       "demoUrl": null
     },
     {
+      "name": "AskMyDoc",
+      "description": "A Retrieval-Augmented Generation (RAG) document assistant. Implements document loading, text chunking, embedding generation, vector storage, and semantic similarity search to generate context-aware responses.",
+      "status": "Completed",
+      "category": "AI Application",
+      "stack": "Python, LangChain, LLMs, Vector Database",
+      "githubUrl": null,
+      "demoUrl": null
+    },
+    {
+      "name": "HomeSolution",
+      "description": "An on-demand home service platform connecting users with electricians, plumbers, and caretakers, with a hybrid search ranking that combines geospatial distance with semantic relevance.",
+      "status": "Completed",
+      "category": "Mobile App",
+      "stack": "React Native, Node.js, Geolocation API",
+      "githubUrl": "https://github.com/Grishj/HomeSolution",
+      "demoUrl": null
+    },
+    {
       "name": "Chat Room App",
       "description": "A real-time chat application built using React Native for frontend and Node.js with WebSocket for backend, enabling live messaging between users.",
       "status": "Completed",
@@ -167,7 +145,7 @@
     },
     {
       "name": "E-Commerce App",
-      "description": "A full-featured e-commerce mobile application with multi-language support (English & Nepali), theme customization, Firebase authentication, and Redux Toolkit state management.",
+      "description": "A full-featured e-commerce mobile application with multi-language support (English and Nepali), theme customization, Firebase authentication, and Redux Toolkit state management.",
       "status": "Completed",
       "category": "Mobile App",
       "stack": "React Native, Firebase, Redux Toolkit",
@@ -202,15 +180,6 @@
       "demoUrl": null
     },
     {
-      "name": "HomeSolution",
-      "description": "An on-demand home service app connecting users with local service providers, with authentication and booking workflows.",
-      "status": "Completed",
-      "category": "Mobile App",
-      "stack": "React Native, Node.js, Geolocation API",
-      "githubUrl": "https://github.com/Grishj/HomeSolution",
-      "demoUrl": null
-    },
-    {
       "name": "Expense Tracker",
       "description": "An offline-first personal finance app with expense categorization, budgeting support, and spending visualization.",
       "status": "Completed",
@@ -223,11 +192,15 @@
 
   "learning": {
     "title": "My Learning Journey",
-    "subtitle": "Mobile Development, AI & Machine Learning",
+    "subtitle": "Software Engineering, Machine Learning & AI",
     "courseData": [
       {
         "year": "2026",
         "courses": [
+          {
+            "name": "Generative AI and LLM Applications",
+            "details": "Course by Sipalaya Info Tech Pvt. Ltd. Ongoing, expected to complete in December 2026."
+          },
           {
             "name": "Machine Learning Fundamentals",
             "details": "Studying core ML concepts including supervised/unsupervised learning, model evaluation, embeddings, and vector databases (pgvector). Grounded in real-world use cases from DocsMate."
@@ -317,13 +290,13 @@
       "TypeScript best practices in React Native"
     ],
     "upcomingGoals": [
-      "Master's degree in Data Science or Artificial Intelligence",
+      "Master of Science in Computer Science",
       "Deep learning and neural network architectures",
       "Advanced agentic AI and autonomous systems",
       "MLOps and model deployment pipelines",
       "Contributing to open source ML/AI tooling"
     ],
-    "philosophy": "I believe in learning by building real applications. My approach combines hands-on project development with structured study — currently working through a four-stage AI/ML curriculum (ML basics → LLM fundamentals → LLM app building → advanced agentic systems) grounded in real DocsMate use cases. Each learning milestone results in something I can ship or apply directly."
+    "philosophy": "I believe in learning by building real applications. My approach combines hands-on project development with structured study, currently working through a four-stage AI/ML curriculum (ML basics, LLM fundamentals, LLM app building, advanced agentic systems) grounded in real DocsMate use cases. Each learning milestone results in something I can ship or apply directly."
   },
 
   "teaching": {
@@ -375,20 +348,20 @@
   "research": {
     "interests": [
       {
+        "title": "Machine Learning and Deep Learning",
+        "description": "Supervised and unsupervised learning, neural network architectures, embeddings, and model evaluation."
+      },
+      {
+        "title": "Large Language Models and NLP",
+        "description": "Retrieval-augmented generation, semantic search, vector databases, and natural language processing for intelligent systems."
+      },
+      {
         "title": "Agentic AI Systems",
-        "description": "Exploring multi-agent architectures, tool-using LLMs, autonomous pipelines, and agent orchestration frameworks."
+        "description": "Exploring multi-agent architectures, tool-using LLMs, and autonomous pipelines."
       },
       {
-        "title": "Machine Learning",
-        "description": "Supervised and unsupervised learning, embeddings, vector databases, and ML model integration in real-world applications."
-      },
-      {
-        "title": "Mobile Software Engineering",
-        "description": "Cross-platform mobile development patterns, performance optimization, and production-grade app architecture."
-      },
-      {
-        "title": "Data Science",
-        "description": "Data-driven application development, RAG pipelines, and leveraging structured data for intelligent software systems."
+        "title": "Applied AI for Software and Service Platforms",
+        "description": "Integrating machine learning into real-world applications such as search ranking, recommendations, and document understanding."
       }
     ],
     "publications": [],
@@ -403,8 +376,8 @@
     "mediaFeatures": [],
     "speakingCTA": {
       "title": "Get in Touch",
-      "text": "I'm open to collaboration, mentoring, and freelance opportunities in mobile development and AI. Feel free to reach out!",
-      "email": "joshigrish058@gmail.com"
+      "text": "I'm open to collaboration, mentoring, and project opportunities in mobile development and AI. Feel free to reach out!",
+      "email": "ergrishjoshi@gmail.com"
     }
   },
 
