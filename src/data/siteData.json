@@ -11,7 +11,7 @@
     "role": "Software Engineer",
     "roleSubtext": "Mobile Applications, Backend Systems, and AI",
     "location": "Kanchanpur, Nepal",
-    "availability": "Open to Master's programs and research roles in AI and intelligent systems"
+    "availability": "Open to software engineering opportunities"
   },
 
   "navigation": [
@@ -29,7 +29,7 @@
     "technicalExpertise": "I have built scalable backend services, user-facing mobile features, and information retrieval systems, including semantic search and <strong>Retrieval-Augmented Generation (RAG)</strong> pipelines. I have also shipped a production mobile app to the Google Play Store, handling app signing, packaging, and release management.",
     "philosophy": "I enjoy building software that needs to scale and interfaces people actually want to use. I care about understanding why a design works as well as how to implement it.",
     "continuousLearning": "I'm currently deepening my knowledge of <strong>machine learning</strong>, <strong>deep learning</strong>, and <strong>large language models</strong>. Recent work includes AskMyDoc, a RAG-based document assistant, and a hybrid search ranking that combines geospatial distance with semantic similarity.",
-    "callToAction": "I'm hoping to pursue a Master of Science in Computer Science to build a stronger theoretical foundation and contribute to research in AI and intelligent systems. If you'd like to discuss my work or opportunities, feel free to <a href=\"mailto:ergrishjoshi@gmail.com\">get in touch</a>."
+    "callToAction": "I enjoy building practical software and exploring how AI can solve real-world problems. If you'd like to discuss my work or opportunities, feel free to <a href=\"mailto:ergrishjoshi@gmail.com\">get in touch</a>."
   },
 
   "resume": {
