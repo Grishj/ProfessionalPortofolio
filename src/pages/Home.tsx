@@ -70,7 +70,7 @@ const Home: React.FC = () => {
                 {/* Call to Action */}
                 <section>
                   <p
-                    className="text-gray-700 leading-relaxed"
+                    className="text-gray-700 leading-relaxed about-cta"
                     dangerouslySetInnerHTML={{ __html: about.callToAction }}
                   />
                 </section>
